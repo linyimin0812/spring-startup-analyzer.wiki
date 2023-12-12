@@ -1,1 +1,1 @@
-Welcome to the spring-startup-analyzer wiki!
+spring-startup-analyzer generates an interactive Spring application startup report that lets you understand what contributes to the application startup time and helps to optimize it.
