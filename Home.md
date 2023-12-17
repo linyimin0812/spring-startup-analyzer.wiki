@@ -9,5 +9,8 @@ spring-startup-analyzer generates an interactive Spring application startup repo
 * [分析能力](使用#1-分析能力)
 * [启动优化](使用#2-启动优化)
 
+# 原理介绍
+To be Continue
+
 # 参考
 * [参考](参考)
